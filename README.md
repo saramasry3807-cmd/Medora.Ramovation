@@ -104,19 +104,28 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 
 ### Project Deliverables
 
-| # | Deliverable | Link |
-| :-: | --- | --- |
-| 1 | Medora Project main file | [Open](https://www.canva.com/design/DAHXWk2Tq0E/A3pnqBkzKVdgEwxWxKnCMQ/edit) |
-| 2 | Competitor analysis and social media analysis | [Open](https://1drv.ms/x/c/0bcf555f5f901382/IQDhA9cWpu9rSKUcR0D1e-vVAdiGB0NHuRIFu6dySJpC-ME?e=760GZm) |
-| 3 | Content analysis | [Open](https://drive.google.com/file/d/1qO2v9S_sXhaBTy2g-64pSIOaNu-d1Cb7/view?usp=sharing) |
-| 4 | 7Ps Analysis & Strategy | [Open](https://docs.google.com/document/d/12uVVYsDid9RAozxZvwoAibguRLkLml52/edit?usp=drive_link) |
-| 5 | KPIs | [Open](https://docs.google.com/document/d/1klerzPOA57tEZEh9ZVzO1K2rQ2sdOaCJ/edit?usp=drive_link) |
-| 6 | Medora Social Media Performance & Recommendations | [Open](https://docs.google.com/document/d/1s-f1szZeA7CGy5HIuar_dwNn3zfXdaM-/edit?usp=drive_link) |
-| 7 | Medora_Awareness_Campaign_Performance_Report | [Open](https://docs.google.com/document/d/1bDG6aQSejpPyLtH9iUw0NX1hRc0UvjDc/edit?usp=drive_link) |
-| 8 | Industry Trends, Opportunities & Barriers | [Open](https://docs.google.com/document/d/1QQczlOuiLJgf-GBzxvXZrTxg_M1JppPH/edit?usp=drive_link) |
-| 9 | Marketing Research | [Open](https://docs.google.com/document/d/1l_MYCMdi59rRPgxCa8byshehjgcWJA0E/edit?usp=drive_link) |
-| 10 | Content plan | [Open](https://docs.google.com/spreadsheets/d/12yVJXjGZXW9Sr-8HLGzBh3KHaXgEoEub/edit?usp=sharing) |
-| 11 | Action | [Open](https://1drv.ms/p/c/0bcf555f5f901382/IQBuAG2c0zm8SpuCwjSCzwRVAQgVQZQzQwzo5LX3EQAhEec?e=r80pIE) |
+| # | Deliverable | Type | In this repo | Original link |
+| :-: | --- | :-: | :-: | :-: |
+| 1 | Medora Project main file | Canva design | [Open](https://canva.link/no3ynwpjfqdxxzd) | [Open](https://www.canva.com/design/DAHXWk2Tq0E/A3pnqBkzKVdgEwxWxKnCMQ/edit) |
+| 2 | Competitor analysis and social media analysis | Excel (OneDrive) | Original link only | [Open](https://1drv.ms/x/c/0bcf555f5f901382/IQDhA9cWpu9rSKUcR0D1e-vVAdiGB0NHuRIFu6dySJpC-ME?e=760GZm) |
+| 3 | Content analysis | PDF | [Open](Final%20Project/02-BMC%26%20Situation%20Analysis/Content-Analysis.pdf) | [Open](https://drive.google.com/file/d/1qO2v9S_sXhaBTy2g-64pSIOaNu-d1Cb7/view?usp=sharing) |
+| 4 | 7Ps Analysis & Strategy | Word | [Open](Final%20Project/03-Strategy/7Ps-Analysis-and-Strategy.docx) | [Open](https://docs.google.com/document/d/12uVVYsDid9RAozxZvwoAibguRLkLml52/edit?usp=drive_link) |
+| 5 | KPIs | Word | [Open](Final%20Project/05-Campaign-KPIs-and-Reporting/KPIs.docx) | [Open](https://docs.google.com/document/d/1klerzPOA57tEZEh9ZVzO1K2rQ2sdOaCJ/edit?usp=drive_link) |
+| 6 | Medora Social Media Performance & Recommendations | Word | [Open](Final%20Project/05-Campaign-KPIs-and-Reporting/Social-Media-Performance-and-Recommendations.docx) | [Open](https://docs.google.com/document/d/1s-f1szZeA7CGy5HIuar_dwNn3zfXdaM-/edit?usp=drive_link) |
+| 7 | Medora_Awareness_Campaign_Performance_Report | Word | [Open](Final%20Project/05-Campaign-KPIs-and-Reporting/Awareness-Campaign-Performance-Report.docx) | [Open](https://docs.google.com/document/d/1bDG6aQSejpPyLtH9iUw0NX1hRc0UvjDc/edit?usp=drive_link) |
+| 8 | Industry Trends, Opportunities & Barriers | Word | [Open](Final%20Project/01-Market-Marketing-Research/Industry-Trends-Opportunities-and-Barriers.docx) | [Open](https://docs.google.com/document/d/1QQczlOuiLJgf-GBzxvXZrTxg_M1JppPH/edit?usp=drive_link) |
+| 9 | Marketing Research | Word | [Open](Final%20Project/01-Market-Marketing-Research/Marketing-Research.docx) | [Open](https://docs.google.com/document/d/1l_MYCMdi59rRPgxCa8byshehjgcWJA0E/edit?usp=drive_link) |
+| 10 | Content plan | Excel | [Open](Final%20Project/04-Content-Plan/Content-Plan.xlsx) | [Open](https://docs.google.com/spreadsheets/d/12yVJXjGZXW9Sr-8HLGzBh3KHaXgEoEub/edit?usp=sharing) |
+| 11 | Action | PowerPoint (OneDrive) | Original link only | [Open](https://1drv.ms/p/c/0bcf555f5f901382/IQBuAG2c0zm8SpuCwjSCzwRVAQgVQZQzQwzo5LX3EQAhEec?e=r80pIE) |
+
+### Repository Structure
+
+| Location | Contents |
+| --- | --- |
+| [`Final Project/`](Final%20Project) | One folder per phase: [`01-Market-Marketing-Research/`](Final%20Project/01-Market-Marketing-Research), [`02-BMC& Situation Analysis/`](Final%20Project/02-BMC%26%20Situation%20Analysis), [`03-Strategy/`](Final%20Project/03-Strategy), [`04-Content-Plan/`](Final%20Project/04-Content-Plan), [`05-Campaign-KPIs-and-Reporting/`](Final%20Project/05-Campaign-KPIs-and-Reporting) |
+| [`Presentation/`](Presentation) | Medora.pdf (slide deck) and the Canva link |
+| [`Project Description.pdf`](Project%20Description.pdf) | Project description |
+| [`Team Members.pdf`](Team%20Members.pdf) | Team members |
 
 ### Medora Links
 
@@ -126,11 +135,3 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 | Canva design | [canva.link/no3ynwpjfqdxxzd](https://canva.link/no3ynwpjfqdxxzd) |
 | Facebook | [medora.ramovation](https://web.facebook.com/medora.ramovation) |
 | Instagram | [@medora.ramovation](https://www.instagram.com/medora.ramovation/) |
-
-### Where the Files Live
-
-| Location | Contents |
-| --- | --- |
-| [**Final Project**](https://github.com/saramasry3807-cmd/Medora.Ramovation/tree/main/Final%20Project) | `01-Market-Marketing-Research/` (Medora Market & Marketing Research.pdf), `02-BMC& Situation Analysis/` (Medora BMC & Situation Analysis.pdf), `03-Strategy/` (Medora Strategy.pdf) |
-| [**Presentation**](https://github.com/saramasry3807-cmd/Medora.Ramovation/tree/main/Presentation) | Medora.pdf (slide deck) |
-| [**Repository root**](https://github.com/saramasry3807-cmd/Medora.Ramovation) | Project Description.pdf, Team Members.pdf, README.md |
