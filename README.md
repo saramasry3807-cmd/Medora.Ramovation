@@ -73,7 +73,7 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 | Objectives | SMART objectives + 5Ss | Mariam |
 | Personas | All 4 personas | Reham |
 | Positioning | USP & key message | Reham |
-| 7Ps | | Hana |
+| 7Ps Strategy | | Hana |
 | Action | Action plan, budget, roles & due dates, social accounts & execution | Hana, Mariam & Reham |
 | Control | Reports and recommendations | Reham, Hana & Mariam |
 
