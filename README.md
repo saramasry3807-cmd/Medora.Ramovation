@@ -107,7 +107,7 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 | # | Deliverable | Type | In this repo | Original link |
 | :-: | --- | :-: | :-: | :-: |
 | 1 | Medora Project main file | Canva design | [Open](https://canva.link/no3ynwpjfqdxxzd) | [Open](https://www.canva.com/design/DAHXWk2Tq0E/A3pnqBkzKVdgEwxWxKnCMQ/edit) |
-| 2 | Competitor analysis and social media analysis | Excel (OneDrive) | Original link only | [Open](https://1drv.ms/x/c/0bcf555f5f901382/IQDhA9cWpu9rSKUcR0D1e-vVAdiGB0NHuRIFu6dySJpC-ME?e=760GZm) |
+| 2 | Competitor analysis and social media analysis | CSV | [Open](Final%20Project/02-BMC%26%20Situation%20Analysis/Competitor-Social-Media-Analysis.csv) | [Open](https://1drv.ms/x/c/0bcf555f5f901382/IQDhA9cWpu9rSKUcR0D1e-vVAdiGB0NHuRIFu6dySJpC-ME?e=760GZm) |
 | 3 | Content analysis | PDF | [Open](Final%20Project/02-BMC%26%20Situation%20Analysis/Content-Analysis.pdf) | [Open](https://drive.google.com/file/d/1qO2v9S_sXhaBTy2g-64pSIOaNu-d1Cb7/view?usp=sharing) |
 | 4 | 7Ps Analysis & Strategy | Word | [Open](Final%20Project/03-Strategy/7Ps-Analysis-and-Strategy.docx) | [Open](https://docs.google.com/document/d/12uVVYsDid9RAozxZvwoAibguRLkLml52/edit?usp=drive_link) |
 | 5 | KPIs | Word | [Open](Final%20Project/05-Campaign-KPIs-and-Reporting/KPIs.docx) | [Open](https://docs.google.com/document/d/1klerzPOA57tEZEh9ZVzO1K2rQ2sdOaCJ/edit?usp=drive_link) |
@@ -116,7 +116,7 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 | 8 | Industry Trends, Opportunities & Barriers | Word | [Open](Final%20Project/01-Market-Marketing-Research/Industry-Trends-Opportunities-and-Barriers.docx) | [Open](https://docs.google.com/document/d/1QQczlOuiLJgf-GBzxvXZrTxg_M1JppPH/edit?usp=drive_link) |
 | 9 | Marketing Research | Word | [Open](Final%20Project/01-Market-Marketing-Research/Marketing-Research.docx) | [Open](https://docs.google.com/document/d/1l_MYCMdi59rRPgxCa8byshehjgcWJA0E/edit?usp=drive_link) |
 | 10 | Content plan | Excel | [Open](Final%20Project/04-Content-Plan/Content-Plan.xlsx) | [Open](https://docs.google.com/spreadsheets/d/12yVJXjGZXW9Sr-8HLGzBh3KHaXgEoEub/edit?usp=sharing) |
-| 11 | Action | PowerPoint (OneDrive) | Original link only | [Open](https://1drv.ms/p/c/0bcf555f5f901382/IQBuAG2c0zm8SpuCwjSCzwRVAQgVQZQzQwzo5LX3EQAhEec?e=r80pIE) |
+| 11 | Action | ODP | [Open](Final%20Project/03-Strategy/Action-Plan.odp) | [Open](https://1drv.ms/p/c/0bcf555f5f901382/IQBuAG2c0zm8SpuCwjSCzwRVAQgVQZQzQwzo5LX3EQAhEec?e=r80pIE) |
 
 ### Medora Links
 
