@@ -32,12 +32,12 @@ The goal was to introduce Medora to doctors and clinic owners and create awarene
 
 | # | Name |
 | :-: | --- |
-| 1 | Hana Ayman Abdelaziz Hafiz |
-| 2 | Ledia Nosser Abdullah Soliman |
-| 3 | Mahmoud Salah Abdelazim Ahmed |
-| 4 | Mariam Mohammed Mamdouh Abdulhaleem Elsenawy |
-| 5 | Reham Badawy Abdelmola Meshref |
-| 6 | **Sara Mohamed Ali Masry** (Team Leader) |
+| 1 | **Sara Mohamed Ali Masry** |
+| 2 | Hana Ayman Abdelaziz Hafiz |
+| 3 | Ledia Nosser Abdullah Soliman |
+| 4 | Mahmoud Salah Abdelazim Ahmed |
+| 5 | Mariam Mohammed Mamdouh Abdulhaleem Elsenawy |
+| 6 | Reham Badawy Abdelmola Meshref |
 
 ---
 
